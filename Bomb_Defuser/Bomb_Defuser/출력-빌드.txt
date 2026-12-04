@@ -1,0 +1,7 @@
+﻿오전 12:15에 빌드를 시작함...
+1>------ 빌드 시작: 프로젝트: Bomb_Defuser, 구성: Debug x64 ------
+1>  Bomb_Defuser.cpp
+1>C:\Users\goldm\source\repos\Bomb_Defuser\Bomb_Defuser\Bomb_Defuser.cpp(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+1>  Bomb_Defuser.vcxproj -> C:\Users\goldm\source\repos\Bomb_Defuser\x64\Debug\Bomb_Defuser.exe
+========== 빌드: 1개 성공, 0개 실패, 0개 최신 상태, 0개 건너뜀 ==========
+========== 빌드이(가) 오전 12:15에 완료되었으며, 01.134 초이(가) 걸림 ==========

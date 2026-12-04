@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Bomb_Defuser/Bomb_Defuser.vcxproj" Id="05dcf32d-235a-4a5f-b168-7a60814c1e87" />
+</Solution>
